@@ -2,17 +2,17 @@
 
 ## 開発用 応募フォーム
 
-- https://tohaneda/saiyo241220.github.io/index.html
+- https://tohaneda.github.io/saiyo241220.github.io/
 
 ## 開発用 シェアーページ（営業・設計・仲介管理）
 
-- https://tohaneda/saiyo241220.github.io/share/sales.html?empId=1111&empName=aaaa&empBranch=AAAA
-- https://tohaneda/saiyo241220.github.io/share/design.html?empId=2222&empName=bbbb&empBranch=BBBB
-- https://tohaneda/saiyo241220.github.io/share/mediation.html?empId=3333&empName=cccc&empBranch=CCCC
+- https://tohaneda.github.io/saiyo241220.github.io/share/sales.html?empId=1111&empName=aaaa&empBranch=AAAA
+- https://tohaneda.github.io/saiyo241220.github.io/share/design.html?empId=2222&empName=bbbb&empBranch=BBBB
+- https://tohaneda.github.io/saiyo241220.github.io/share/mediation.html?empId=3333&empName=cccc&empBranch=CCCC
 
 ## 開発用 FAQページ
 
-- https://tohaneda/saiyo241220.github.io/faq/
+- https://tohaneda.github.io/saiyo241220.github.io/faq/
 
 # デザインページ
 - https://www.figma.com/design/Euh0lXVl5gOysxazr0HKaf/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%A9%E3%83%AB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0?node-id=1293-9546&p=f
