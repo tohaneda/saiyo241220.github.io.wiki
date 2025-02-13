@@ -10,10 +10,6 @@ https://console.cloud.google.com/welcome/new?inv=1&invt=Abpang&project=referrals
 
 https://cloud.google.com/api-gateway/docs/configure-dev-env?hl=ja
 
-- cloudCLIのインストール
-
-https://cloud.google.com/sdk/docs/install?hl=ja
-
 
 # API実行 Cloud Functions
 
@@ -21,3 +17,25 @@ https://cloud.google.com/sdk/docs/install?hl=ja
 
 https://console.cloud.google.com/functions/list?env=gen2&cloudshell=true&hl=ja&inv=1&invt=AbpbSw&project=referralsaiyo-poc
 
+
+# 開発環境での構築
+
+- cloudCLIのインストール
+
+https://cloud.google.com/sdk/docs/install?hl=ja
+
+- 
+
+```
+$ pip install functions-framework
+
+```
+
+
+# ビルド方法
+
+- 設定は cloudbuild.yaml
+
+```
+$ gcloud builds submit
+```
