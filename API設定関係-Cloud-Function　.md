@@ -36,6 +36,15 @@ $ pip install functions-framework
 
 - 設定は cloudbuild.yaml
 
+
+- Cloud Resource Manager APIの有効化 が必要
+
+```
+$ gcloud services enable cloudresourcemanager.googleapis.com
+```
+
+- ビルドコマンド
+
 ```
 $ gcloud builds submit
 ```
