@@ -6,12 +6,18 @@ https://console.cloud.google.com/welcome/new?inv=1&invt=Abpang&project=referrals
 
 # CLI 環境構築
 
-- GoogleCloudCLIの設定
+- GoogleCloudCLI コンソール（Web）
+
 https://cloud.google.com/api-gateway/docs/configure-dev-env?hl=ja
+
+- cloudCLIのインストール
+
+https://cloud.google.com/sdk/docs/install?hl=ja
+
 
 # API実行 Cloud Functions
 
-cloud functions
-https://console.cloud.google.com/functions/list?env=gen2&cloudshell=true&hl=ja&inv=1&invt=AbpbSw&project=referralsaiyo-poc
+- cloud functionsWeb画面
 
+https://console.cloud.google.com/functions/list?env=gen2&cloudshell=true&hl=ja&inv=1&invt=AbpbSw&project=referralsaiyo-poc
 
