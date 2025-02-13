@@ -2,6 +2,8 @@
 
 羽田さんに依頼
 
+https://console.cloud.google.com/welcome/new?inv=1&invt=Abpang&project=referralsaiyo-poc
+
 # 環境構築
 
 - GoogleCloudCLIの設定
