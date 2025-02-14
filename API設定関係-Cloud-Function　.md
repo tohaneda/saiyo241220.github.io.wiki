@@ -72,6 +72,8 @@ steps:
 % gcloud services enable cloudresourcemanager.googleapis.com
 ```
 
+- ビルドコマンド
+
 ```
 % gcloud builds submit
 ```
