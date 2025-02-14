@@ -64,7 +64,7 @@ steps:
       - --memory=256MB
       - --timeout=60s
       - --env-vars-file=.env.yaml
-```cloudbuild.yaml
+```
 
 - Cloud Resource Manager APIの有効化 が必要
 
