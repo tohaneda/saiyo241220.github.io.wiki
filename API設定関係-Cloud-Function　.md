@@ -31,22 +31,9 @@ https://cloud.google.com/sdk/docs/install?hl=ja
 ```
 
 
-# ビルド方法
+# GoogleCLIコマンド
 
-- 設定は cloudbuild.yaml
-
-
-- Cloud Resource Manager APIの有効化 が必要
-
-```
-% gcloud services enable cloudresourcemanager.googleapis.com
-```
-
-- ビルドコマンド
-
-```
-% gcloud builds submit
-```
+## 開発関係
 
 - Google認証へのログイン
 
@@ -58,4 +45,17 @@ https://cloud.google.com/sdk/docs/install?hl=ja
 
 ```
 % functions-framework --target check_address --port 8080
+```
+
+## ビルド
+- 設定は cloudbuild.yaml
+
+- Cloud Resource Manager APIの有効化 が必要
+
+```
+% gcloud services enable cloudresourcemanager.googleapis.com
+```
+
+```
+% gcloud builds submit
 ```
