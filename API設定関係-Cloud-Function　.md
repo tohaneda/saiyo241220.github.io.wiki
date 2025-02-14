@@ -27,8 +27,7 @@ https://cloud.google.com/sdk/docs/install?hl=ja
 - 
 
 ```
-$ pip install functions-framework
-
+% pip install functions-framework
 ```
 
 
@@ -40,11 +39,23 @@ $ pip install functions-framework
 - Cloud Resource Manager APIの有効化 が必要
 
 ```
-$ gcloud services enable cloudresourcemanager.googleapis.com
+% gcloud services enable cloudresourcemanager.googleapis.com
 ```
 
 - ビルドコマンド
 
 ```
-$ gcloud builds submit
+% gcloud builds submit
+```
+
+- Google認証へのログイン
+
+```
+% gcloud auth application-default login
+```
+
+- 開発サーバの立ち上げ
+
+```
+% functions-framework --target check_address --port 8080
 ```
