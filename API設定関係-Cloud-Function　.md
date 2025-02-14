@@ -50,7 +50,7 @@ https://cloud.google.com/sdk/docs/install?hl=ja
 ## ビルド
 - 設定は cloudbuild.yaml
 
-```cloudbuild.yaml
+```
 steps:
   - name: 'gcr.io/cloud-builders/gcloud'
     args:
@@ -64,7 +64,7 @@ steps:
       - --memory=256MB
       - --timeout=60s
       - --env-vars-file=.env.yaml
-```
+```cloudbuild.yaml
 
 - Cloud Resource Manager APIの有効化 が必要
 
